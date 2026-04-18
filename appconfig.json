@@ -1,0 +1,12 @@
+{
+  "appName": "Drop Alert",
+  "description": "Monitors the RuneMetrics drop log and alerts when specific items drop",
+  "majorVersion": 1,
+  "minorVersion": 0,
+  "defaultWidth": 270,
+  "defaultHeight": 350,
+  "appUrl": "index.html",
+  "configUrl": "",
+  "iconUrl": "",
+  "permissions": "pixel,overlay"
+}

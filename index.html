@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="appconfig" content="appconfig.json"><title>Drop Alert</title><style>* { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0e0e1a;
+      color: #d0d0d0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      font-size: 13px;
+      padding: 10px;
+      width: 260px;
+    }
+    h2 { color: #ffd700; font-size: 15px; margin-bottom: 6px; }
+    #status {
+      padding: 5px 8px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+      font-size: 12px;
+    }
+    .s-off { background: #2a1a1a; color: #f66; }
+    .s-search { background: #2a2a1a; color: #fa0; }
+    .s-on { background: #1a2a1a; color: #4f4; }
+    label { display: block; margin-bottom: 4px; font-size: 12px; color: #999; }
+    input[type="text"] {
+      background: #1a1a2a; border: 1px solid #444; color: #eee;
+      padding: 4px 6px; border-radius: 3px; width: 100%; margin-bottom: 8px;
+    }
+    .btn {
+      display: inline-block; padding: 4px 10px; border-radius: 3px;
+      cursor: pointer; font-size: 12px; border: 1px solid; margin-right: 4px; margin-bottom: 6px;
+      background: none; color: #4f4; border-color: #4f4;
+    }
+    .btn:hover { opacity: 0.8; }
+    .btn-warn { color: #fa0; border-color: #fa0; }
+    #log {
+      background: #111; border: 1px solid #333; border-radius: 4px;
+      padding: 6px; max-height: 200px; overflow-y: auto;
+      font-size: 11px; line-height: 1.6;
+    }
+    .log-drop { color: #4f4; }
+    .log-alert { color: #ffd700; font-weight: bold; }
+    .log-info { color: #88a; }
+    .log-err { color: #f66; }
+    #count { text-align: center; font-size: 18px; color: #ffd700; padding: 4px; }</style><script defer="defer" src="index.js"></script></head><body><h2>⚔ Drop Alert</h2><div id="status" class="s-off">Not running</div><div id="count"></div><label>Watch for item:</label> <input id="watchItem" value="Hermodic plate"> <button class="btn" id="startBtn">Start</button> <button class="btn btn-warn" id="testBtn">Test Alert</button><div id="log"></div><div id="output"></div></body></html>
